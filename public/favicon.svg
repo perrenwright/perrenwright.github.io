@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Perren Wright monogram">
+  <rect width="64" height="64" rx="14" fill="#0f4c5c" />
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="#f8f7f4"
+    font-family="Inter, system-ui, -apple-system, sans-serif"
+    font-size="25"
+    font-weight="700"
+    letter-spacing="-0.04em"
+  >
+    PW
+  </text>
+</svg>
